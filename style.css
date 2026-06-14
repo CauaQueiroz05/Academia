@@ -1,0 +1,80 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+body { background: #111; color: white; display: flex; flex-direction: column; align-items: center; min-height: 100vh; }
+
+/* Fundo específico para as telas de login e erro */
+body.bg-login { 
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48'); 
+    background-size: cover; 
+    background-position: center; 
+    justify-content: center; 
+}
+
+/* Cabeçalho */
+header { background: #1c1c1c; padding: 20px; border-bottom: 3px solid #ff0000; width: 100%; text-align: center; }
+.logo { font-size: 32px; font-weight: bold; color: white; text-align: center; margin-bottom: 20px; }
+.logo span { color: #ff0000; }
+header .logo { margin-bottom: 0; }
+
+/* Caixas centrais (Cards) */
+.container { display: flex; justify-content: center; align-items: center; margin-top: 40px; width: 100%; }
+.box { background: rgba(20,20,20,0.95); width: 400px; padding: 35px; border: 2px solid #ff0000; border-radius: 15px; box-shadow: 0 0 25px rgba(255,0,0,0.5); text-align: center; }
+.box-home { width: 500px; } 
+
+/* Textos e Formulários */
+h1, h2 { color: #ff0000; margin-bottom: 25px; text-transform: uppercase; }
+p { font-size: 16px; margin-bottom: 25px; }
+form { text-align: left; }
+label { color: white; font-weight: bold; }
+input, select { width: 100%; padding: 12px; margin-top: 8px; margin-bottom: 18px; border: 1px solid #444; border-radius: 8px; background-color: #2b2b2b; color: white; font-size: 15px; }
+input:focus, select:focus { outline: none; border-color: #ff0000; box-shadow: 0 0 10px rgba(255,0,0,0.7); }
+
+/* Botões */
+button, .botao { display: inline-block; width: 100%; padding: 12px; background: #ff0000; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.3s; text-transform: uppercase; text-decoration: none; text-align: center; margin-bottom: 15px; }
+button:hover, .botao:hover { background: #cc0000; transform: scale(1.03); }
+.botao-secundario { background: #444; width: auto; padding: 12px 25px; }
+.botao-secundario:hover { background: #333; }
+.botoes-home { display: flex; justify-content: center; gap: 15px; }
+.botoes-home .botao { width: auto; padding: 12px 25px; margin-bottom: 0; }
+
+/* Links e Mensagens do PHP */
+.voltar { display: block; text-align: center; color: white; text-decoration: none; font-size: 14px; margin-top: 10px; }
+.voltar:hover { color: #ff0000; }
+.mensagem { background: #2b2b2b; padding: 15px; border-left: 5px solid #ff0000; margin-bottom: 20px; border-radius: 5px; text-align: left;}
+.mensagem h3 { color: #ff0000; margin-bottom: 10px; text-transform: none; font-size: 18px;}
+.mensagem p { margin-bottom: 0; font-size: 14px; }
+/* Tabela de alunos */
+.tabela-container { align-items: flex-start; }
+.box-lista { width: 90%; max-width: 900px; }
+table { width: 100%; border-collapse: collapse; background: #1c1c1c; margin-bottom: 20px; }
+th, td { padding: 12px; text-align: center; border: 1px solid #444; }
+th { background: #ff0000; color: white; }
+tr:hover { background: #333; }
+.sucesso { border-left-color: #00aa44; }
+
+/* Menu superior */
+.menu { margin-top: 15px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.botao-menu { background: #333; color: white; text-decoration: none; padding: 10px 14px; border-radius: 8px; font-weight: bold; transition: .3s; }
+.botao-menu:hover { background: #ff0000; transform: scale(1.03); }
+.botao-menu.sair { background: #ff0000; }
+.botao-menu.sair:hover { background: #cc0000; }
+
+/* Acoes da tabela */
+.acoes { display: flex; justify-content: center; gap: 8px; align-items: center; flex-wrap: wrap; }
+.acoes form { display: inline; }
+.pequeno { width: auto !important; padding: 8px 12px !important; font-size: 13px !important; margin: 0 !important; }
+.excluir { background: #8b0000 !important; }
+.excluir:hover { background: #5c0000 !important; }
+
+/* Cards de treino */
+.cards-treino { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; margin: 20px 0; text-align: left; }
+.treino-card { background: #1c1c1c; border: 1px solid #ff0000; border-radius: 12px; padding: 20px; box-shadow: 0 0 10px rgba(255,0,0,.25); }
+.treino-card h3 { color: #ff0000; margin-bottom: 12px; }
+.treino-card ul { padding-left: 18px; }
+.treino-card li { margin-bottom: 8px; }
+
+@media (max-width: 700px) {
+    .botoes-home { flex-direction: column; }
+    .botoes-home .botao { width: 100%; }
+    table { font-size: 13px; }
+    th, td { padding: 8px; }
+}
